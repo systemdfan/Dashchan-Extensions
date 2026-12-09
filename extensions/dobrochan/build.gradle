@@ -1,7 +1,7 @@
 apply plugin: 'chan-extension'
 
 chan {
-	versionName '1.15'
+	versionName '1.16'
 	apiVersion 1
 	hosts 'dobrochan.cc', 'www.dobrochan.cc'
 }
